@@ -1,3 +1,10 @@
+arc-theme (20221218-4) unstable; urgency=medium
+
+  * Add patch for revised budgie-menu changes
+    0001-Support-budgie-menu-styling-for-10.10.4-and-prior-ve.patch
+
+ -- David Mohammed <fossfreedom@ubuntu.com>  Mon, 30 Nov 2026 19:21:58 +0000
+
 arc-theme (20221218-3) unstable; urgency=medium
 
   * Add patches for labwc support
