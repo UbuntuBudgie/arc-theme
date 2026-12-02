@@ -1,3 +1,15 @@
+arc-theme (20221218-5) unstable; urgency=medium
+
+  * Switch from building with the whole of cinnamon and gnome-shell
+    instead use the latest available in the source
+    d/control - drop B/D on cinnamon and gnome-shell
+    d/rules - build for the latest available versions of cinnamon and
+      gnome-shell in the source
+  * d/control - switch from using -dev packages for glib-compile-resources
+     now B/D with libgio-2.0-dev-bin
+
+ -- David Mohammed <fossfreedom@ubuntu.com>  Wed, 02 Dec 2026 22:08:17 +0000
+
 arc-theme (20221218-4) unstable; urgency=medium
 
   * Add patch for revised budgie-menu changes

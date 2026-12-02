@@ -6,7 +6,7 @@ export DH_VERBOSE = 1
 
 override_dh_auto_configure:
 	dh_auto_configure -- \
-		-Dthemes=cinnamon,gnome-shell,gtk3,gtk4,metacity,plank,unity,xfwm,labwc
+		-Dthemes=cinnamon,gnome-shell,gtk3,gtk4,metacity,plank,unity,xfwm,labwc -Dcinnamon_version=5.4 -Dgnome_shell_version=43
 
 override_dh_fixperms:
 	dh_fixperms
